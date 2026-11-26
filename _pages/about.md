@@ -12,6 +12,8 @@ Yizhang He is currently an associate professor at the Global College, Shanghai J
 
 His research interests lie in **big data analytics**, **trustworthy graph analytics**, and **large language models**. He is broadly interested in building reliable, privacy-aware, and intelligent data systems.
 
+You can reach me at [{{ site.author.email }}](mailto:{{ site.author.email }}).
+
 ## <span id="news">News & Activities</span>
 
 - **November 2026 — Paper accepted at KDD 2027.** Our paper [**“Interpretable Unsupervised Community Detection with LLM-Symbolized Structured Processes”**](https://openreview.net/forum?id=nCB1bK4HYe) has been accepted by **KDD 2027**.
